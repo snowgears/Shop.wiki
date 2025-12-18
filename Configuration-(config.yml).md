@@ -1,65 +1,65 @@
 **`config.yml`**
 * **General Settings**
-    * [usePermissions](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#usePermissions)
-    * [checkUpdates](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#checkUpdates)
-    * [enableGUI](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#enableGUI)
-    * [commandAlias](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#commandAlias)
-    * [deletePlayerShopsAfterXHoursOffline](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#deletePlayerShopsAfterXHoursOffline)
+    * [usePermissions](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#usePermissions)
+    * [checkUpdates](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#checkUpdates)
+    * [enableGUI](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#enableGUI)
+    * [commandAlias](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#commandAlias)
+    * [deletePlayerShopsAfterXHoursOffline](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#deletePlayerShopsAfterXHoursOffline)
 * **Currency and Economy**
-    * [currency](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#currency)
-    * [allowFractionalCurrency](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#allowFractionalCurrency)
-    * [allowPartialSales](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#allowPartialSales)
-    * [checkItemDurability](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#checkItemDurability)
-    * [ignoreItemRepairCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#ignoreItemRepairCost)
-    * [creationCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#creationCost)
-    * [destructionCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#destructionCost)
-    * [teleportCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#teleportCost)
-    * [teleportCooldown](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#teleportCooldown)
-    * [returnCreationCost](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#returnCreationCost)
-    * [priceSuffixes](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#priceSuffixes)
+    * [currency](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#currency)
+    * [allowFractionalCurrency](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#allowFractionalCurrency)
+    * [allowPartialSales](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#allowPartialSales)
+    * [checkItemDurability](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#checkItemDurability)
+    * [ignoreItemRepairCost](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#ignoreItemRepairCost)
+    * [creationCost](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#creationCost)
+    * [destructionCost](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#destructionCost)
+    * [teleportCost](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#teleportCost)
+    * [teleportCooldown](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#teleportCooldown)
+    * [returnCreationCost](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#returnCreationCost)
+    * [priceSuffixes](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#priceSuffixes)
 * **Shop Display**
-    * [displayType](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayType)
-    * [displayNameTags](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayNameTags)
-    * [displayCycle](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayCycle)
-    * [forceDisplayToNoneIfBlocked](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#forceDisplayToNoneIfBlocked)
-    * [displayLightLevel](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayLightLevel)
-    * [setGlowingItemFrame](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#setGlowingItemFrame)
-    * [setGlowingSignText](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#setGlowingSignText)
+    * [displayType](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#displayType)
+    * [displayNameTags](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#displayNameTags)
+    * [displayCycle](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#displayCycle)
+    * [forceDisplayToNoneIfBlocked](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#forceDisplayToNoneIfBlocked)
+    * [displayLightLevel](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#displayLightLevel)
+    * [setGlowingItemFrame](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#setGlowingItemFrame)
+    * [setGlowingSignText](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#setGlowingSignText)
 * **Shop Interactions**
-    * [actionMappings](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#action-mappings)
-    * [creationMethod](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#creationMethod)
-    * [displayFloatingCreateText](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayFloatingCreateText)
-    * [allowCreativeSelection](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#allowCreativeSelection)
-    * [destroyShopRequiresSneak](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#destroyShopRequiresSneak)
-    * [playSounds](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#playSounds)
-    * [playEffects](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#playEffects)
-    * [inverseComboShops](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#inverseComboShops)
-    * [itemList](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#itemList)
-    * [worldBlacklist](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#worldBlacklist)
-    * [enabledContainers](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#enabledContainers)
+    * [actionMappings](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#action-mappings)
+    * [creationMethod](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#creationMethod)
+    * [displayFloatingCreateText](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#displayFloatingCreateText)
+    * [allowCreativeSelection](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#allowCreativeSelection)
+    * [destroyShopRequiresSneak](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#destroyShopRequiresSneak)
+    * [playSounds](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#playSounds)
+    * [playEffects](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#playEffects)
+    * [inverseComboShops](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#inverseComboShops)
+    * [itemList](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#itemList)
+    * [worldBlacklist](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#worldBlacklist)
+    * [enabledContainers](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#enabledContainers)
 * **Database Logging & Notifications**
-    * [logging](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#logging)
-    * [offlinePurchaseNotifications](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#offlinePurchaseNotifications)
+    * [logging](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#logging)
+    * [offlinePurchaseNotifications](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#offlinePurchaseNotifications)
 * **Integrations**
-    * [worldGuard](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#worldguard)
-    * [lwc](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#lwc)
-    * [bentoBox](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#bentobox)
-    * [advancedRegionMarket](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#advancedregionmarket)
-    * [plotSquared](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#plotsquared)
-    * [bolt.trustIntegration](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#bolt-trustintegration)
-    * [blockProt.trustIntegration](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#blockprot-trustintegration)
-    * [hookTowny](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#hookTowny)
-    * [dynmap-marker](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#dynmap-marker)
-    * [bluemap-marker](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#bluemap-marker)
+    * [worldGuard](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#worldguard)
+    * [lwc](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#lwc)
+    * [bentoBox](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#bentobox)
+    * [advancedRegionMarket](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#advancedregionmarket)
+    * [plotSquared](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#plotsquared)
+    * [bolt.trustIntegration](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#bolt-trustintegration)
+    * [blockProt.trustIntegration](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#blockprot-trustintegration)
+    * [hookTowny](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#hookTowny)
+    * [dynmap-marker](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#dynmap-marker)
+    * [bluemap-marker](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#bluemap-marker)
 * **Shop Performance Optimizations**
-    * [displayProcessInterval](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayProcessInterval)
-    * [displayMovementThreshold](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#displayMovementThreshold)
-    * [maxShopDisplayDistance](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#maxShopDisplayDistance)
-    * [shopSearchRadius](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#shopSearchRadius)
+    * [displayProcessInterval](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#displayProcessInterval)
+    * [displayMovementThreshold](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#displayMovementThreshold)
+    * [maxShopDisplayDistance](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#maxShopDisplayDistance)
+    * [shopSearchRadius](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#shopSearchRadius)
 * **Debug Tools**
-    * [logLevel](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#logLevel)
-    * [enableLogColor](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#enableLogColor)
-    * [debug](https://github.com/snowgears/shopbugs/wiki/Configuration-(config.yml)#debug)
+    * [logLevel](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#logLevel)
+    * [enableLogColor](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#enableLogColor)
+    * [debug](https://github.com/snowgears/shop/wiki/Configuration-(config.yml)#debug)
 
 # General Settings
 
@@ -1258,7 +1258,7 @@ Controls the **Bolt Trust Players** integration (Shop v1.11 feature) that allows
   - Only for **shop container clicks** (the shop chest/barrel/etc. click flow).
   - Only when the container is **protected by Bolt** and Bolt reports the player can open it.
 
-For a full player/admin explanation (including troubleshooting), see: **[Trust Players](https://github.com/snowgears/shopbugs/wiki/Trust-Players)**.
+For a full player/admin explanation (including troubleshooting), see: **[Trust Players](https://github.com/snowgears/shop/wiki/Trust-Players)**.
 
 ```yaml
 bolt:
@@ -1294,7 +1294,7 @@ If a player tries to create a shop on a container that is already protected by *
 - **Default text**: `&cYou are not allowed to create a shop on this chest.`
 
 ### Troubleshooting quick notes
-- **“I clicked the chest and it opened instead of buying/selling”**: If you see the `interaction.openTrusted` message, that click was treated as a trusted open, so **Shop did not transact**. Close the container and interact with the **shop sign** to buy/sell (see [Trust Players](https://github.com/snowgears/shopbugs/wiki/Trust-Players)).
+- **“I clicked the chest and it opened instead of buying/selling”**: If you see the `interaction.openTrusted` message, that click was treated as a trusted open, so **Shop did not transact**. Close the container and interact with the **shop sign** to buy/sell (see [Trust Players](https://github.com/snowgears/shop/wiki/Trust-Players)).
 - **“I disabled this but the chest still opens”**: Confirm you restarted/reloaded Shop after changing `config.yml`, and double-check the player is not the **shop owner** or a **Shop operator**. (Depending on the shop type, Shop may allow operators to open other players’ shop containers via Shop’s own logic.)
 
 ## blockProt.trustIntegration
@@ -1309,7 +1309,7 @@ Controls the **BlockProt Trust Players** integration (Shop v1.11 feature) that a
   - Only for **shop container clicks** (the shop chest/barrel/etc. click flow).
   - Only when the container is **protected by BlockProt** and BlockProt reports the player can access it.
 
-For a full player/admin explanation (including troubleshooting), see: **[Trust Players](https://github.com/snowgears/shopbugs/wiki/Trust-Players)**.
+For a full player/admin explanation (including troubleshooting), see: **[Trust Players](https://github.com/snowgears/shop/wiki/Trust-Players)**.
 
 ```yaml
 blockProt:
@@ -1345,7 +1345,7 @@ If a player tries to create a shop on a container that is already protected by *
 - **Default text**: `&cYou are not allowed to create a shop on this chest.`
 
 ### Troubleshooting quick notes
-- **“I clicked the chest and it opened instead of buying/selling”**: If you see the `interaction.openTrusted` message, that click was treated as a trusted open, so **Shop did not transact**. Close the container and interact with the **shop sign** to buy/sell (see [Trust Players](https://github.com/snowgears/shopbugs/wiki/Trust-Players)).
+- **“I clicked the chest and it opened instead of buying/selling”**: If you see the `interaction.openTrusted` message, that click was treated as a trusted open, so **Shop did not transact**. Close the container and interact with the **shop sign** to buy/sell (see [Trust Players](https://github.com/snowgears/shop/wiki/Trust-Players)).
 - **“I disabled this but the chest still opens”**: Confirm you restarted/reloaded Shop after changing `config.yml`, and double-check the player is not the **shop owner** or a **Shop operator**. (Depending on the shop type, Shop may allow operators to open other players’ shop containers via Shop’s own logic.)
 
 ## hookTowny
