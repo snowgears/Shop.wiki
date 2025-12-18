@@ -1,5 +1,3 @@
-# Language Configuration Files
-
 The Shop plugin features a customizable text system that allows server administrators to modify messages, sign formats, and display elements. This enables localization to different languages and custom styling to match server themes.
 
 ## Overview
