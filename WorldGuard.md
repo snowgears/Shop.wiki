@@ -1,5 +1,3 @@
-# WorldGuard Integration
-
 The Shop plugin works with WorldGuard to control where players can create and use shops. When WorldGuard is installed, Shop automatically respects your region permissions.
 
 ## Quick Start (Most Servers)
